@@ -4,7 +4,7 @@
     "Group": 3,
     "Cost": 5,
     "Class": "Ship",
-    "Type": 1,
+    "Type": "Equip",
     "Health": 7,
     "Limit": 2,
     "Ability": "WARD, Before deploy optionally shuffle 'Pirate's into deck, reduce cost by the total cost shuffled\nAllied 'Pirate's gain 1 Health\nOn deploy: Opponent loses 1 gold\nSlow, 1PT: Steal or gain 1 gold"
@@ -14,7 +14,7 @@
     "Group": 3,
     "Cost": 5,
     "Class": "Ship",
-    "Type": 1,
+    "Type": "Equip",
     "Health": 7,
     "Limit": 2,
     "Ability": "WARD, Before deploy optionally shuffle 'Pirate's into deck, reduce cost by the total cost shuffled\n1PT, INVESTIGATE Unit 1; Add 1 'Pirate'\nAllied 'Pirate's cost in hand is reduced by 1 (Min 1)"
@@ -24,7 +24,7 @@
     "Group": 3,
     "Cost": 5,
     "Class": "Ship",
-    "Type": 1,
+    "Type": "Equip",
     "Health": 8,
     "Limit": 2,
     "Ability": "WARD, Before deploy optionally shuffle 'Pirate's into deck, reduce cost by the total cost shuffled\n1PT, Target Unit; Reduce its power by 2 and SILENCE it until next end\nAllied 'Pirate's and 'Ship's gain 1 Armour"
@@ -34,7 +34,7 @@
     "Group": 3,
     "Cost": 6,
     "Class": "Ship",
-    "Type": 1,
+    "Type": "Equip",
     "Health": 8,
     "Limit": 2,
     "Ability": "WARD, Before deploy optionally shuffle 'Pirate's into deck, reduce cost by the total cost shuffled\nAllied abilities deal +1 damage\n1PT, Target Enemy: Deal it 2 Damage"
@@ -44,7 +44,7 @@
     "Group": 3,
     "Cost": 7,
     "Class": "Ship",
-    "Type": 1,
+    "Type": "Equip",
     "Health": 9,
     "Limit": 2,
     "Ability": "WARD, Before deploy optionally shuffle 'Pirate's into deck, reduce cost by the total cost shuffled\n'Pirate's gain 1 Power\n1PT, Target 'Pirate': It gains RUSH and an additional Attack"
@@ -54,7 +54,7 @@
     "Group": 3,
     "Cost": 6,
     "Class": "Undead Ship",
-    "Type": 1,
+    "Type": "Equip",
     "Health": 8,
     "Limit": 2,
     "Ability": "WARD, Before deploy optionally shuffle 'Pirate's into deck, reduce cost by the total cost shuffled\nAllied 'Undead' units gain 1 Power\nSlow, 1PT Deploy a 'Pirate' from grave additionally as 'Undead'"
