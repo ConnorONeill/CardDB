@@ -18,7 +18,7 @@
     "Quan": 2
   },
   "Black Eye": {
-    "Quan": 1
+    "Quan": 2
   },
   "Pirate Recruiter": {
     "Quan": 2
@@ -27,16 +27,13 @@
     "Quan": 2
   },
   "Pirate Apprentice": {
-    "Quan": 2
-  },
-  "Merciless Looting": {
-    "Quan": 2
+    "Quan": 1
   },
   "Shipyard": {
     "Quan": 2
   },
   "Shipwreck": {
-    "Quan": 2
+    "Quan": 1
   },
   "Fireball": {
     "Quan": 1
@@ -54,7 +51,7 @@
     "Quan": 1
   },
   "Oath to Knowledge": {
-    "Quan": 2
+    "Quan": 1
   },
   "Oath to Strength": {
     "Quan": 1
@@ -62,7 +59,16 @@
   "Oath to Silence": {
     "Quan": 1
   },
-  "Oath to Being": {
+  "Quick Repairs": {
+    "Quan": 2
+  },
+  "Cannonball": {
+    "Quan": 1
+  },
+  "Disruption": {
+    "Quan": 1
+  },
+  "Shatter": {
     "Quan": 1
   },
   "Poisoned Cloak": {
@@ -75,18 +81,27 @@
     "Quan": 2
   },
   "Frigate": {
-    "Quan": 2
+    "Quan": 1
   },
   "Galleon": {
-    "Quan": 2
+    "Quan": 1
   },
   "Man O' War": {
-    "Quan": 2
+    "Quan": 1
   },
   "Ferry of the Damned": {
+    "Quan": 1
+  },
+  "Bucker": {
     "Quan": 2
   },
-  "Haste Boots": {
+  "Power Sap": {
     "Quan": 2
+  },
+  "Razer-Sharp Spear": {
+    "Quan": 1
+  },
+  "Flintlock Pistol": {
+    "Quan": 1
   }
 }

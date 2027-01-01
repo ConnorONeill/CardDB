@@ -39,31 +39,31 @@
     "Quan": 2
   },
   "Poisoned Cloak": {
-    "Quan": 2
+    "Quan": 1
   },
   "Extender Stick": {
     "Quan": 1
   },
   "Razor-Sharp Spear": {
-    "Quan": 2
-  },
-  "Organ Remover": {
     "Quan": 1
   },
   "Phantasm's Shroud": {
-    "Quan": 1
+    "Quan": 2
   },
   "Bookstand": {
     "Quan": 2
   },
   "Magic Sapping Glove": {
+    "Quan": 2
+  },
+  "Power Sap": {
     "Quan": 1
   },
-  "Magic Sapping Cloak": {
+  "Guardian Shield": {
     "Quan": 1
   },
   "Oath to Being": {
-    "Quan": 2
+    "Quan": 1
   },
   "Oath to Knowledge": {
     "Quan": 3
@@ -83,16 +83,16 @@
   "Oath to Silence": {
     "Quan": 2
   },
+  "Oath to Protection": {
+    "Quan": 2
+  },
+  "Quick Repairs": {
+    "Quan": 1
+  },
   "Piercing Arrow": {
     "Quan": 1
   },
   "Fireball": {
-    "Quan": 1
-  },
-  "Eruption": {
-    "Quan": 1
-  },
-  "Magical Footwear": {
     "Quan": 1
   }
 }

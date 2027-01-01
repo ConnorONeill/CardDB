@@ -36,7 +36,7 @@
     "Quan": 2
   },
   "Forced Entombment": {
-    "Quan": 3
+    "Quan": 2
   },
   "Ghoulification": {
     "Quan": 2
@@ -65,20 +65,20 @@
   "Shatter": {
     "Quan": 1
   },
+  "Cannonball": {
+    "Quan": 1
+  },
   "Haste Boots": {
     "Quan": 1
   },
-  "Mobility Boots": {
-    "Quan": 1
-  },
   "Scouting Boots": {
-    "Quan": 2
+    "Quan": 1
   },
   "Poisoned Cloak": {
     "Quan": 2
   },
   "Razor-Sharp Spear": {
-    "Quan": 2
+    "Quan": 1
   },
   "Organ Remover": {
     "Quan": 2
@@ -87,9 +87,18 @@
     "Quan": 2
   },
   "Phantasm's Shroud": {
-    "Quan": 2
+    "Quan": 1
   },
   "War Suit": {
     "Quan": 2
+  },
+  "Buckler": {
+    "Quan": 1
+  },
+  "Power Sap": {
+    "Quan": 2
+  },
+  "Soul Forged Plate": {
+    "Quan": 1
   }
 }

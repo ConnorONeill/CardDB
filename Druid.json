@@ -14,26 +14,29 @@
   "Recon Druid": {
     "Quan": 2
   },
-  "Hunting Hawk": {
-    "Quan": 1
+  "Necro Druid": {
+    "Quan": 2
   },
   "Sabre Tooth": {
     "Quan": 2
   },
   "Hunting Wolf": {
-    "Quan": 3
+    "Quan": 2
   },
   "Cattle Dog": {
     "Quan": 2
   },
-  "Pistol Shrimp": {
+  "Guardian Wolf": {
+    "Quan": 1
+  },
+  "Tundra Wolf": {
     "Quan": 1
   },
   "Steel Teeth": {
     "Quan": 2
   },
   "Shearers": {
-    "Quan": 2
+    "Quan": 1
   },
   "Haste Boots": {
     "Quan": 2
@@ -45,18 +48,24 @@
     "Quan": 2
   },
   "Poisoned Cloak": {
-    "Quan": 2
+    "Quan": 1
   },
   "Extender Stick": {
     "Quan": 1
   },
-  "Vampiric Blade": {
+  "War Suit": {
     "Quan": 1
   },
-  "War Suit": {
+  "Phantasm's Shroud": {
     "Quan": 2
   },
-  "Phantasm's Shroud": {
+  "Buckler": {
+    "Quan": 1
+  },
+  "Power Sap": {
+    "Quan": 1
+  },
+  "Guardian Shield": {
     "Quan": 1
   },
   "Hunting Season": {
@@ -81,7 +90,7 @@
     "Quan": 1
   },
   "Intervention": {
-    "Quan": 2
+    "Quan": 1
   },
   "Angel's Judgment": {
     "Quan": 1
@@ -90,6 +99,12 @@
     "Quan": 1
   },
   "Magical Footwear": {
-    "Quan": 2
+    "Quan": 1
+  },
+  "Conjure Wolf Spirit": {
+    "Quan": 1
+  },
+  "Ghoulification": {
+    "Quan": 1
   }
 }
