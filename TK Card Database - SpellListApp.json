@@ -13,18 +13,18 @@
     "Group": 2,
     "Type": "Permament",
     "Class": "Pirate Ship",
-    "Cost": 2,
+    "Cost": 1,
     "Limit": 2,
-    "Ability": "All Allied ships gain 3 Health\n1PT INVESTIGATE Equip 3; Add a 'Ship'"
+    "Ability": "All Allied ships gain 3 Health\nGOLD 1, 1PT, INVESTIGATE Equip 3; Add a 'Ship'"
   },
   "Shipwreck": {
     "Name": "Shipwreck",
     "Group": 2,
     "Type": "General",
     "Class": "Pirate",
-    "Cost": 3,
+    "Cost": 1,
     "Limit": 2,
-    "Ability": "Destroy all allied units (min 2); Deal instances of 2 damage per 'Ship' destroyed to all enemy units, or face if there are no enemy units, then deal instances of 1 damage for each other ally destroyed, then deploy a 'Ferry of The Damned' from your deck"
+    "Ability": "Destroy all allied units including min 1 'Ship'; Deal instances of 2 damage per 'Ship' destroyed to all enemy units, or face if there are no enemy units, then deal instances of 1 damage for each other ally destroyed, then deploy a 'Ferry of The Damned' from your deck"
   },
   "Treasure Map": {
     "Name": "Treasure Map",
@@ -34,6 +34,33 @@
     "Cost": 1,
     "Limit": 2,
     "Ability": "Target enemy zone in column with no allied units; During end mark that zone\nIf life is damaged through marked zone; Gain 3 gold"
+  },
+  "Cannonball": {
+    "Name": "Cannonball",
+    "Group": 2,
+    "Type": "General",
+    "Class": "Pirate",
+    "Cost": 1,
+    "Limit": 2,
+    "Ability": "Target unit becomes ranged until end, On targets first attack, before attack damage: deal 2 damage to the target and 2 damage to all adjacent units."
+  },
+  "Quick Repairs": {
+    "Name": "Quick Repairs",
+    "Group": 2,
+    "Type": "Reaction",
+    "Class": "",
+    "Cost": 0,
+    "Limit": 2,
+    "Ability": "Target unit: Heal 3 damage, If Relic heal 4 instead, overheal -1 is turned into temp shield\nKICK GOLD 1: play immediately after damage resolves on a unit"
+  },
+  "Conjure Wolf Spirit": {
+    "Name": "Conjure Wolf Spirit",
+    "Group": 2,
+    "Type": "General",
+    "Class": "Druid",
+    "Cost": 1,
+    "Limit": 2,
+    "Ability": "Deploy 1 1C X/3 \"if deployed with a \"druid\" in support gain 2 health\" 'Dog' 'Animal' token . X is equal to the amount of units the opponent controls. \nKICK GOLD 1: Summon 2 tokens"
   },
   "Hunting Season": {
     "Name": "Hunting Season",
@@ -85,7 +112,7 @@
     "Group": 2,
     "Type": "General",
     "Class": "Undead",
-    "Cost": 1,
+    "Cost": "X",
     "Limit": 2,
     "Ability": "Sacrifice a unit, target a unit in the grave, Cost is equal to grave unit cost - sacrificed unit cost; Deploy the unit from grave additionally as 'Undead'"
   },
@@ -105,7 +132,7 @@
     "Class": "Oath",
     "Cost": "X",
     "Limit": 2,
-    "Ability": "Target unit in grave, the cost of this card is equal to the cost of the unit +1 (if the target is a 'Cultist' the cost is the cost of the unit); deploy it with +1 Power"
+    "Ability": "Target 'Cultist' unit in grave; Deploy at Cost\nCost +1; Instead target any unit, target gains 1 Power"
   },
   "Oath to Knowledge": {
     "Name": "Oath to Knowledge",
@@ -141,7 +168,7 @@
     "Class": "Oath",
     "Cost": 3,
     "Limit": 1,
-    "Ability": "Target unit, equip or permament; Place 'Oath' cards in the grave equal to its cost then destroy it"
+    "Ability": "Target unit, equip or permament; Bottom stack 'Oath' cards in the grave equal to its cost then exile it"
   },
   "Oath to Strength": {
     "Name": "Oath to Strength",
@@ -150,7 +177,7 @@
     "Class": "Oath",
     "Cost": 1,
     "Limit": 2,
-    "Ability": "Target unit; it gains 2 power and 'If this unit deals face damage gain 1 gold equal to half the 'Oath' cards in grave (round down)' until end"
+    "Ability": "Target unit; it gains 2 power and 'If this unit deals face damage gain 1 gold equal to half the 'Oath' cards in grave (round down, max 2)' until end"
   },
   "Oath to Silence": {
     "Name": "Oath to Silence",
@@ -220,9 +247,9 @@
     "Group": 2,
     "Type": "General",
     "Class": "Arcane",
-    "Cost": 2,
+    "Cost": 1,
     "Limit": 1,
-    "Ability": "Target permament spell or an equipment; Destroy it"
+    "Ability": "Target equipment; Destroy it\nKICK GOLD 1; Target Permament instead"
   },
   "Magical Footwear": {
     "Name": "Magical Footwear",
@@ -232,5 +259,14 @@
     "Cost": 1,
     "Limit": 2,
     "Ability": "Target unequipped unit: Equip a \"Boots\" equip from your deck to it"
+  },
+  "Oath To Protection": {
+    "Name": "Oath To Protection",
+    "Group": 2,
+    "Type": "General",
+    "Class": "Oath",
+    "Cost": 1,
+    "Limit": 2,
+    "Ability": "Grants unit +2 SHIELD and TAUNT until next end\nCOST +1; Grants +4 instead"
   }
 }

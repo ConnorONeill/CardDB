@@ -8,7 +8,7 @@
     "Power": 1,
     "Health": 5,
     "Limit": 2,
-    "Ability": "SLOW Once per turn; you can deploy an 'Animal' unit of cost 1 or less from your hand or of cost 2 or less if an 'Animal' is in support"
+    "Ability": "Once per turn; you can deploy an 'Animal' unit from your hand at cost -1"
   },
   "Wolf Druid": {
     "Name": "Wolf Druid",
@@ -17,7 +17,7 @@
     "Class": "Druid Archer",
     "Cost": 2,
     "Power": 3,
-    "Health": 4,
+    "Health": 5,
     "Limit": 2,
     "Ability": "1PT, before attack; this unit can turn into a melee 'Dog Animal' unit and gains 2 total health or back into its original form losing 2 bonus health"
   },
@@ -39,18 +39,29 @@
     "Class": "Druid Archer",
     "Cost": 1,
     "Power": 2,
-    "Health": 2,
+    "Health": 3,
     "Limit": 2,
-    "Ability": "Grants HASTE to an ‘Animal’ in support\nGains RUSH if an ‘Animal’ is in support"
+    "Ability": "Grants RUSH to an ‘Animal’ in support\nGains RUSH if an ‘Animal’ is in support\nGOLD 1 Give HASTE to a unit in support"
   },
-  "Hunting Hawk": {
-    "Name": "Hunting Hawk",
+  "Necro Druid": {
+    "Name": "Necro Druid",
+    "Group": 0,
+    "Type": "Ranged",
+    "Class": "Druid",
+    "Cost": 1,
+    "Power": 1,
+    "Health": 3,
+    "Limit": 2,
+    "Ability": "Grants 1 Power to support\nDEATHRATTLE; Summon a 2/2 wolf token into this units zone"
+  },
+  "Tundra Wolf": {
+    "Name": "Tundra Wolf",
     "Group": 0,
     "Type": "Melee",
-    "Class": "Bird Animal",
+    "Class": "Dog Animal",
     "Cost": 1,
     "Power": 2,
-    "Health": 3,
+    "Health": 4,
     "Limit": 2,
     "Ability": "RUSH (Can attack units the turn it is played)"
   },
@@ -61,7 +72,7 @@
     "Class": "Cat Animal",
     "Cost": 2,
     "Power": 4,
-    "Health": 7,
+    "Health": 8,
     "Limit": 2,
     "Ability": "\"Here kitty, kitty, kitty...\""
   },
@@ -94,9 +105,20 @@
     "Class": "Crustacean Animal",
     "Cost": 1,
     "Power": 2,
-    "Health": 3,
+    "Health": 4,
     "Limit": 2,
     "Ability": "This unit's attacks cause the defending units next attack's damage to be reduced by 2"
+  },
+  "Guardian Wolf": {
+    "Name": "Guardian Wolf",
+    "Group": 0,
+    "Type": "Melee",
+    "Class": "Dog Animal",
+    "Cost": 1,
+    "Power": 1,
+    "Health": 5,
+    "Limit": 2,
+    "Ability": "TAUNT (Enemy attacks on adjacent tiles are redirected to this unit)\nGains 1 Health for each other allied 'Dog'"
   },
   "Sea Captain": {
     "Name": "Sea Captain",
@@ -115,8 +137,8 @@
     "Type": "Ranged",
     "Class": "Pirate",
     "Cost": 1,
-    "Power": 2,
-    "Health": 3,
+    "Power": 1,
+    "Health": 5,
     "Limit": 2,
     "Ability": "Supporting unit gains SCOUTING\nGOLD 1 (0 While you control a ship) 1PT: Move an ally into support"
   },
@@ -127,7 +149,7 @@
     "Class": "Pirate",
     "Cost": 2,
     "Power": 2,
-    "Health": 4,
+    "Health": 5,
     "Limit": 2,
     "Ability": "The first time in a turn an adjacent 'Pirate' attacks an enemy: Deal it damage equal to this units power"
   },
@@ -140,7 +162,7 @@
     "Power": 2,
     "Health": 4,
     "Limit": 2,
-    "Ability": "If there is a supporting 'Pirate' this unit gains 2 Health  \nIf you control a 'Ship' all 'Pirate's gain 1 Health"
+    "Ability": "TAUNT\nIf there is a supporting 'Pirate' this unit gains 1 Health\nIf you control a 'Ship' all 'Pirate's gain 1 Health"
   },
   "Crazy Samuel": {
     "Name": "Crazy Samuel",
@@ -151,7 +173,7 @@
     "Power": 1,
     "Health": 4,
     "Limit": 2,
-    "Ability": "This unit gains abilities based on the sum of the 'Pirate's and 'Ship's you control; Exactly 1: Gain 1 Armour, 2 or more: Gain 1 Power, 3 or more: Gain HASTE,4 or more: Gain an additional attack"
+    "Ability": "This unit gains abilities based on the sum of the 'Pirate's and 'Ship's you control; Exactly 1: Gain 1 Armour, 2 or more: Gain 1 Power, 3 or more: Gain HASTE,5 or more: Gain an additional attack"
   },
   "Black Eye": {
     "Name": "Black Eye",
@@ -184,7 +206,7 @@
     "Power": 2,
     "Health": 4,
     "Limit": 2,
-    "Ability": "RUSH\nIf you control a 'Ship' or two or more 'Pirate's this units cost is reduced by 1\nWhile you control a 'Ship' all units you control gain RUSH and this unit and Support gains 1 power"
+    "Ability": "RUSH\nIf you control a 'Ship' or two or more 'Pirate's this units cost is reduced by 1\nWhile you control a 'Ship', Support gains 1 power"
   },
   "Pirate Apprentice": {
     "Name": "Pirate Apprentice",
@@ -228,7 +250,7 @@
     "Power": 2,
     "Health": 6,
     "Limit": 2,
-    "Ability": "When this unit is sent from field to grave; place up to 2 1G 2/1 Melee 'Undead' Tokens in free zones."
+    "Ability": "DEATHRATTLE; place up to 2 1G 2/1 Melee 'Undead' Tokens in free zones."
   },
   "Undead Queen": {
     "Name": "Undead Queen",
@@ -248,7 +270,7 @@
     "Class": "Undead Broker",
     "Cost": 2,
     "Power": 1,
-    "Health": 4,
+    "Health": 5,
     "Limit": 2,
     "Ability": "Whenever another unit you control is sent to the grave; gain gold equal to half of its cost. (Round up)"
   },
@@ -259,9 +281,9 @@
     "Class": "Undead Special",
     "Cost": 1,
     "Power": 2,
-    "Health": 4,
+    "Health": 3,
     "Limit": 2,
-    "Ability": "If this unit is sent to the grave, target enemy; deal 2 damage to it"
+    "Ability": "If this unit is sent to the grave, target enemy; deal 2 damage to it\nIf this unit is deployed from the grave; Gain +1 Health and TAUNT"
   },
   "The Butcher": {
     "Name": "The Butcher",
@@ -270,7 +292,7 @@
     "Class": "Undead Special",
     "Cost": 2,
     "Power": 3,
-    "Health": 7,
+    "Health": 6,
     "Limit": 2,
     "Ability": "KICK GOLD 1 (0 if the opponent controls more units) When this unit is deployed; Sacrifice a unit, the opponent sacrifices a unit with lowest health (your choice if tied)"
   },
@@ -283,7 +305,7 @@
     "Power": 2,
     "Health": 3,
     "Limit": 2,
-    "Ability": "During your turn, if this card is in the graveyard and you have a unit hand you can discard it;  Deploy this card"
+    "Ability": "During End, if this card is in the graveyard and you have a unit hand you can discard it;  Deploy this card"
   },
   "Runner": {
     "Name": "Runner",
@@ -302,7 +324,7 @@
     "Type": "Ranged",
     "Class": "Undead",
     "Cost": 2,
-    "Power": 2,
+    "Power": 3,
     "Health": 4,
     "Limit": 2,
     "Ability": "On deploy; INVESTIGATE unit 3, destroy a unit investigated, KICK GOLD 1 Deploy that unit before destroying it"
@@ -336,9 +358,9 @@
     "Class": "Dragon",
     "Cost": 4,
     "Power": 3,
-    "Health": 10,
+    "Health": 6,
     "Limit": 2,
-    "Ability": "On deploy; You can bottom stack any number of Spells in your grave, this unit gains 1 Power and 1 Health per spell"
+    "Ability": "On deploy; You can bottom stack any number of Spells in your grave, this unit gains 1 Power and 1 Health per spell, also gains WARD until the end of the next turn"
   },
   "Cursed Fighter": {
     "Name": "Cursed Fighter",
@@ -346,7 +368,7 @@
     "Type": "Melee",
     "Class": "Cultist",
     "Cost": 2,
-    "Power": 3,
+    "Power": 2,
     "Health": 6,
     "Limit": 2,
     "Ability": "When a spell is played; Gain 1 'power' until the end of the turn\nIf this unit has at least 3 bonus power; it gains PIERCING"
@@ -360,7 +382,7 @@
     "Power": 1,
     "Health": 5,
     "Limit": 2,
-    "Ability": "SLOW, 2PT, when you play an 'Oath' Spell; Gain 1 Gold"
+    "Ability": "SLOW, When you play your first and third 'Oath' spell a turn; Gain 1 Gold"
   },
   "Cultist Priest": {
     "Name": "Cultist Priest",
@@ -402,7 +424,7 @@
     "Class": "Cultist Thief",
     "Cost": 1,
     "Power": 2,
-    "Health": 3,
+    "Health": 4,
     "Limit": 2,
     "Ability": "RUSH\nIf this card deals face damage or defeats a unit; You can look at your opponents spell hand, you may cast a spell from it as a 'Cultist' spell at cost -1 (min 1)"
   },
