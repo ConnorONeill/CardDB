@@ -260,8 +260,8 @@
     "Limit": 2,
     "Ability": "Target unequipped unit: Equip a \"Boots\" equip from your deck to it"
   },
-  "Oath To Protection": {
-    "Name": "Oath To Protection",
+  "Oath to Protection": {
+    "Name": "Oath to Protection",
     "Group": 2,
     "Type": "General",
     "Class": "Oath",
